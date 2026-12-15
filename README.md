@@ -22,7 +22,7 @@
 A full-stack rental accommodation platform inspired by Airbnb that allows users to explore property listings, manage accommodations, and handle bookings.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kashikajindal/StayNest/main/screenshots/staynest-home.webp" width="90%" alt="StayNest Homepage"/>
+  <img src="https://drive.google.com/file/d/1yddN62uge0x7clwBG-QHQtbSHv27kGI7/view?usp=drive_link" width="90%" alt="StayNest Homepage"/>
 </p>
 
 **Tech Stack:** Node.js, Express.js, MongoDB, EJS, HTML, CSS, JavaScript
@@ -37,11 +37,11 @@ A full-stack rental accommodation platform inspired by Airbnb that allows users 
 - MongoDB relationships and data population.
 
 <p align="center">
-  <a href="https://stay-nest-hazel.vercel.app/">
-    <img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Website-brightgreen?style=for-the-badge" alt="Live Demo"/>
+  <a href="https://staynest-mumz.onrender.com/">
+    <img src="https://drive.google.com/file/d/1yddN62uge0x7clwBG-QHQtbSHv27kGI7/view?usp=drive_link" alt="Live Demo"/>
   </a>
   <a href="https://github.com/kashikajindal/StayNest">
-    <img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-blue?style=for-the-badge&logo=github" alt="GitHub"/>
+    <img src="https://drive.google.com/file/d/1yddN62uge0x7clwBG-QHQtbSHv27kGI7/view?usp=drive_link" alt="GitHub"/>
   </a>
 </p>
 
@@ -52,7 +52,7 @@ A full-stack rental accommodation platform inspired by Airbnb that allows users 
 A full-stack book rental application designed to manage books, customers, rentals, and returns through separate dashboards for customers and store staff.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kashikajindal/BookNest/main/screenshots/booknest-dashboard.webp" width="90%" alt="BookNest Staff Dashboard"/>
+  <img src="https://drive.google.com/file/d/1-LRZ9y-asN35gr1LRpvwXpTSC5T1NYdA/view?usp=sharing" width="90%" alt="BookNest Staff Dashboard"/>
 </p>
 
 **Tech Stack:** React.js, Tailwind CSS, Node.js, Express.js, MySQL
@@ -68,10 +68,10 @@ A full-stack book rental application designed to manage books, customers, rental
 
 <p align="center">
   <a href="https://frontend-hj3e.onrender.com/">
-    <img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Website-brightgreen?style=for-the-badge" alt="Live Demo"/>
+    <img src="https://drive.google.com/file/d/1-LRZ9y-asN35gr1LRpvwXpTSC5T1NYdA/view?usp=sharing" alt="Live Demo"/>
   </a>
   <a href="https://github.com/kashikajindal/BookNest">
-    <img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-blue?style=for-the-badge&logo=github" alt="GitHub"/>
+    <img src="https://drive.google.com/file/d/1-LRZ9y-asN35gr1LRpvwXpTSC5T1NYdA/view?usp=sharing" alt="GitHub"/>
   </a>
 </p>
 
