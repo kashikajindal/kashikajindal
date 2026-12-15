@@ -3,15 +3,15 @@
 
 🎓 Final-year Computer Science undergraduate at **Thapar Institute of Engineering & Technology**.
 
-💻 Passionate about building real-world applications and solving problems through technology.
+💻 Passionate about turning ideas into real-world applications.
 
-🚀 Interested in **Full Stack Development, Software Engineering, and Backend Technologies**.
+🚀 Interested in Full Stack Development, Software Engineering, and Backend Technologies.
 
 🧩 Experienced in building web applications using React.js, Next.js, Node.js, Express.js, MongoDB, and MySQL.
 
-📚 Always learning new technologies, improving my problem-solving skills, and exploring better ways to build scalable applications.
+📚 Always exploring new technologies, improving my problem-solving skills, and learning to build scalable applications.
 
-🤝 Open to collaborating on interesting projects and contributing to meaningful software solutions!
+🤝 Open to collaboration, learning, and creating impactful solutions!
 
 ---
 
@@ -22,7 +22,7 @@
 A full-stack rental accommodation platform inspired by Airbnb that allows users to explore property listings, manage accommodations, and handle bookings.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kashikajindal/StayNest/main/screenshots/staynest-home.png" width="90%" alt="StayNest Homepage"/>
+  <img src="https://raw.githubusercontent.com/kashikajindal/StayNest/main/screenshots/staynest-home.webp" width="90%" alt="StayNest Homepage"/>
 </p>
 
 **Tech Stack:** Node.js, Express.js, MongoDB, EJS, HTML, CSS, JavaScript
@@ -36,12 +36,12 @@ A full-stack rental accommodation platform inspired by Airbnb that allows users 
 - Booking management with reservation date validation.
 - MongoDB relationships and data population.
 
-<p>
+<p align="center">
   <a href="https://stay-nest-hazel.vercel.app/">
-    <img src="https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Website-brightgreen?style=for-the-badge" alt="Live Demo"/>
   </a>
   <a href="https://github.com/kashikajindal/StayNest">
-    <img src="https://img.shields.io/badge/Source_Code-GitHub-blue?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-blue?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
 </p>
 
@@ -52,7 +52,7 @@ A full-stack rental accommodation platform inspired by Airbnb that allows users 
 A full-stack book rental application designed to manage books, customers, rentals, and returns through separate dashboards for customers and store staff.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kashikajindal/BookNest/main/screenshots/booknest-dashboard.png" width="90%" alt="BookNest Staff Dashboard"/>
+  <img src="https://raw.githubusercontent.com/kashikajindal/BookNest/main/screenshots/booknest-dashboard.webp" width="90%" alt="BookNest Staff Dashboard"/>
 </p>
 
 **Tech Stack:** React.js, Tailwind CSS, Node.js, Express.js, MySQL
@@ -66,12 +66,12 @@ A full-stack book rental application designed to manage books, customers, rental
 - RESTful API integration between frontend and backend.
 - Structured relational database using MySQL.
 
-<p>
+<p align="center">
   <a href="https://frontend-hj3e.onrender.com/">
-    <img src="https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Website-brightgreen?style=for-the-badge" alt="Live Demo"/>
   </a>
   <a href="https://github.com/kashikajindal/BookNest">
-    <img src="https://img.shields.io/badge/Source_Code-GitHub-blue?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-blue?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
 </p>
 
@@ -89,22 +89,24 @@ A machine learning project focused on analyzing customer data and predicting cus
 - Identification of patterns associated with customer churn.
 - Machine learning-based churn prediction.
 
-<a href="https://github.com/kashikajindal/Customer_churn_prediction">
-  <img src="https://img.shields.io/badge/Source_Code-GitHub-blue?style=for-the-badge&logo=github" />
-</a>
+<p align="center">
+  <a href="https://github.com/kashikajindal/Customer_churn_prediction">
+    <img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-blue?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+</p>
 
 ---
 
 # 💻 Tech Stack
 
-### Programming Languages
+### 👩‍💻 Programming Languages
 
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
-### Frontend Development
+### 🎨 Frontend Development
 
 ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
@@ -112,14 +114,14 @@ A machine learning project focused on analyzing customer data and predicting cus
 ![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-### Backend & Databases
+### ⚙️ Backend & Databases
 
 ![Node.js](https://img.shields.io/badge/Node.js-%2343853D.svg?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Tools
+### 🛠️ Tools & Technologies
 
 ![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
@@ -130,9 +132,9 @@ A machine learning project focused on analyzing customer data and predicting cus
 # 🏆 Achievements & Certifications
 
 - Solved **850+ problems on LeetCode**, focusing on Data Structures and Algorithms.
-- Deloitte Australia Data Analytics Job Simulation – Forage.
-- Advanced Relational Database and SQL – Coursera.
-- TypeScript in React: Higher Order Components – Coursera.
+- **Deloitte Australia Data Analytics Job Simulation** – Forage.
+- **Advanced Relational Database and SQL** – Coursera.
+- **TypeScript in React: Higher Order Components** – Coursera.
 
 ---
 
@@ -144,7 +146,7 @@ A machine learning project focused on analyzing customer data and predicting cus
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kashikajindal&theme=dark&hide_border=false&layout=compact" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kashikajindal&theme=dark&hide_border=false&layout=compact"/>
 </p>
 
 ---
