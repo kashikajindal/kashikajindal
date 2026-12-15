@@ -1,18 +1,167 @@
-# 💫 About Me:
-🎓 I'm a Computer Science undergraduate passionate about turning ideas into impactful code.<br>💡 I love exploring new technologies, solving real-world problems, and building creative solutions.<br>🔍 Currently focusing on Web Development, Competitive Programming, and Software Engineering.<br>🤝 Let’s collaborate, contribute, and create something legendary!
 
+# 💫 About Me
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/kashika._.22) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kashikajindal22) 
+🎓 Final-year Computer Science undergraduate at **Thapar Institute of Engineering & Technology**.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=kashikajindal&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=kashikajindal&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=kashikajindal&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+💻 Passionate about building real-world applications and solving problems through technology.
+
+🚀 Interested in **Full Stack Development, Software Engineering, and Backend Technologies**.
+
+🧩 Experienced in building web applications using React.js, Next.js, Node.js, Express.js, MongoDB, and MySQL.
+
+📚 Always learning new technologies, improving my problem-solving skills, and exploring better ways to build scalable applications.
+
+🤝 Open to collaborating on interesting projects and contributing to meaningful software solutions!
 
 ---
-[![](https://visitcount.itsvg.in/api?id=kashikajindal&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+# 🚀 Featured Projects
+
+## 🔹 StayNest — Full Stack Rental Platform
+
+A full-stack rental accommodation platform inspired by Airbnb that allows users to explore property listings, manage accommodations, and handle bookings.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kashikajindal/StayNest/main/screenshots/staynest-home.png" width="90%" alt="StayNest Homepage"/>
+</p>
+
+**Tech Stack:** Node.js, Express.js, MongoDB, EJS, HTML, CSS, JavaScript
+
+**Key Features:**
+- User authentication and authorization using bcrypt and express-session.
+- Separate guest and host functionalities.
+- Complete CRUD operations for property listings.
+- Image uploads and cloud storage using Cloudinary and Multer.
+- Search functionality based on location.
+- Booking management with reservation date validation.
+- MongoDB relationships and data population.
+
+<p>
+  <a href="https://stay-nest-hazel.vercel.app/">
+    <img src="https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge" />
+  </a>
+  <a href="https://github.com/kashikajindal/StayNest">
+    <img src="https://img.shields.io/badge/Source_Code-GitHub-blue?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
+
+## 🔹 BookNest — Book Rental Management System
+
+A full-stack book rental application designed to manage books, customers, rentals, and returns through separate dashboards for customers and store staff.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kashikajindal/BookNest/main/screenshots/booknest-dashboard.png" width="90%" alt="BookNest Staff Dashboard"/>
+</p>
+
+**Tech Stack:** React.js, Tailwind CSS, Node.js, Express.js, MySQL
+
+**Key Features:**
+- Separate authentication and dashboards for customers and staff.
+- JWT-based authentication and role-based authorization.
+- Book inventory and customer management.
+- Book rental and return management.
+- Rental history and customer rental tracking.
+- RESTful API integration between frontend and backend.
+- Structured relational database using MySQL.
+
+<p>
+  <a href="https://frontend-hj3e.onrender.com/">
+    <img src="https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge" />
+  </a>
+  <a href="https://github.com/kashikajindal/BookNest">
+    <img src="https://img.shields.io/badge/Source_Code-GitHub-blue?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
+
+## 🔹 Customer Churn Prediction
+
+A machine learning project focused on analyzing customer data and predicting customer churn to understand customer retention patterns.
+
+**Tech Stack:** Python, Machine Learning, Data Analysis
+
+**Key Features:**
+- Customer data preprocessing and analysis.
+- Exploratory Data Analysis (EDA).
+- Identification of patterns associated with customer churn.
+- Machine learning-based churn prediction.
+
+<a href="https://github.com/kashikajindal/Customer_churn_prediction">
+  <img src="https://img.shields.io/badge/Source_Code-GitHub-blue?style=for-the-badge&logo=github" />
+</a>
+
+---
+
+# 💻 Tech Stack
+
+### Programming Languages
+
+![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+
+### Frontend Development
+
+![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+### Backend & Databases
+
+![Node.js](https://img.shields.io/badge/Node.js-%2343853D.svg?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Tools
+
+![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
+---
+
+# 🏆 Achievements & Certifications
+
+- Solved **850+ problems on LeetCode**, focusing on Data Structures and Algorithms.
+- Deloitte Australia Data Analytics Job Simulation – Forage.
+- Advanced Relational Database and SQL – Coursera.
+- TypeScript in React: Higher Order Components – Coursera.
+
+---
+
+# 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kashikajindal&theme=dark&hide_border=false&include_all_commits=true&count_private=true" height="165"/>
+  <img src="https://nirzak-streak-stats.vercel.app/?user=kashikajindal&theme=dark&hide_border=false" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kashikajindal&theme=dark&hide_border=false&layout=compact" />
+</p>
+
+---
+
+# 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/kashikajindal">
+    <img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/kashikajindal22/">
+    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  ✨ <i>Building, learning, and growing one project at a time!</i>
+</p>
